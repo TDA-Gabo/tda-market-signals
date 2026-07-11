@@ -54,10 +54,11 @@ pip install -r requirements.txt
 
 ## Roadmap
 
-- [ ] Notebook 01: Market Data — collection data
-- [ ] Notebook 02: Topological transitions — first view of topological transitions
-- [ ] Notebook 03: Early warning signal — L² norm + spectral density for warning signals
+- [x] Notebook 01: Market Data — collection data
+- [x] Notebook 02: Topological transitions — first view of topological transitions
+- [x] Notebook 03: Early warning signal — L² norm + spectral density for warning signals
 - [ ] Notebook 04: Parameter Adjustment — persistence-based w vs w=50
+- [ ] Statistical significance testing (Kendall's τ + surrogate-data nulls, per Guttal et al.)
 - [ ] src/ modules
 - [ ] tests/
 
@@ -66,6 +67,9 @@ pip install -r requirements.txt
 ## References
 
 - Gidea & Katz (2018) — *Topological Data Analysis of Financial Time Series* — [arxiv.org/abs/1703.04385](https://arxiv.org/abs/1703.04385)
+- Guttal, Raghavendra, Goel & Hoarau (2016) — *Lack of Critical Slowing Down Suggests that Financial Meltdowns Are Not Critical Transitions, yet Rising Variability Could Signal Systemic Risk* — [doi:10.1371/journal.pone.0144198](https://doi.org/10.1371/journal.pone.0144198)
+
+See [`article/ARTICLE.md`](article/ARTICLE.md) for the full write-up connecting both papers to this project's results.
 
 ---
 
