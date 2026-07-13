@@ -14,7 +14,7 @@ We reproduce and extend **Gidea & Katz (2018)**, the foundational paper on TDA a
 The pipeline:
 1. **Establish baseline** — what does calm market topology look like?
 2. **Detect transitions** — how does topology change approaching a crisis?
-3. **Build early warning signal** — $L^2$ norm + spectral density, 250 days ahead
+3. **Build early warning signals** — $L^1$/$L^2$ norms of the persistence landscape, plus their rolling spectral density, variance, and lag-1 autocorrelation (500-day windows), following Gidea & Katz (2018) and Guttal et al. (2016); trend strength tested with Kendall's τ over the 250 trading days before each crash
 4. **Test** — does persistence-based window selection outperform $w = 50$?
 
 ---
@@ -28,17 +28,15 @@ tda-market-signals/
 │   ├── 01_market_data.ipynb
 │   ├── 02_topological_transitions.ipynb
 │   ├── 03_early_warning_signal.ipynb
-│   └── 04_parameter_adjustment.ipynb
-├── src/
+│   └── 04_parameter_adjustment.ipynb   (planned)
+├── src/                                 (planned)
 │   ├── __init__.py
 │   ├── rolling.py       ← rolling window TDA
 │   ├── signals.py       ← L² norm, spectral density
 │   └── visualization.py ← financial TDA plots
 ├── data/
-└── tests/
-└── test_signals.py
-
----
+└── tests/                               (planned)
+    └── test_signals.py
 
 ---
 
@@ -54,11 +52,12 @@ pip install -r requirements.txt
 
 ## Roadmap
 
-- [x] Notebook 01: Market Data — collection data
+- [x] Notebook 01: Market Data — data collection
 - [x] Notebook 02: Topological transitions — first view of topological transitions
-- [x] Notebook 03: Early warning signal — L² norm + spectral density for warning signals
+- [x] Notebook 03: Early warning signal — L¹/L² norms, spectral density, variance, ACF, and Kendall's τ trend testing
+- [x] Statistical trend testing (Kendall's τ over the 250-day pre-crash window, per Guttal et al.)
+- [ ] Statistical significance testing (surrogate-data null models, per Guttal et al.)
 - [ ] Notebook 04: Parameter Adjustment — persistence-based w vs w=50
-- [ ] Statistical significance testing (Kendall's τ + surrogate-data nulls, per Guttal et al.)
 - [ ] src/ modules
 - [ ] tests/
 
@@ -68,8 +67,6 @@ pip install -r requirements.txt
 
 - Gidea & Katz (2018) — *Topological Data Analysis of Financial Time Series* — [arxiv.org/abs/1703.04385](https://arxiv.org/abs/1703.04385)
 - Guttal, Raghavendra, Goel & Hoarau (2016) — *Lack of Critical Slowing Down Suggests that Financial Meltdowns Are Not Critical Transitions, yet Rising Variability Could Signal Systemic Risk* — [doi:10.1371/journal.pone.0144198](https://doi.org/10.1371/journal.pone.0144198)
-
-See [`article/ARTICLE.md`](article/ARTICLE.md) for the full write-up connecting both papers to this project's results.
 
 ---
 
