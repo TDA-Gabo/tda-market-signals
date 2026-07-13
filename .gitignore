@@ -16,6 +16,7 @@ data/raw/
 *.csv
 *.parquet
 *.npy
+*.pkl
 
 # VS Code
 .vscode/

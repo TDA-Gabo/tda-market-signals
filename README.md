@@ -48,6 +48,14 @@ cd tda-market-signals
 pip install -r requirements.txt
 ```
 
+Generated data files (`data/*.csv`, `data/*.pkl`) are not tracked in git — regenerate them by running the notebooks in order:
+
+```bash
+jupyter nbconvert --to notebook --execute --inplace notebooks/01_market_data.ipynb   # writes data/market_returns.csv
+jupyter nbconvert --to notebook --execute --inplace notebooks/02_topological_transitions.ipynb   # writes data/persistence_diagrams.pkl
+jupyter nbconvert --to notebook --execute --inplace notebooks/03_early_warning_signal.ipynb
+```
+
 ---
 
 ## Roadmap
