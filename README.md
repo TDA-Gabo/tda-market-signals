@@ -15,7 +15,7 @@ The pipeline:
 1. **Establish baseline** — what does calm market topology look like?
 2. **Detect transitions** — how does topology change approaching a crisis?
 3. **Build early warning signals** — $L^1$/$L^2$ norms of the persistence landscape, plus their rolling spectral density, variance, and lag-1 autocorrelation (500-day windows), following Gidea & Katz (2018) and Guttal et al. (2016); trend strength tested with Kendall's τ over the 250 trading days before each crash
-4. **Test** — does persistence-based window selection outperform $w = 50$?
+4. **Benchmark** — do the topological indicators add anything over classical volatility measures (realized volatility, GARCH(1,1)) on the same pre-crash windows?
 
 ---
 
@@ -28,7 +28,7 @@ tda-market-signals/
 │   ├── 01_market_data.ipynb
 │   ├── 02_topological_transitions.ipynb
 │   ├── 03_early_warning_signal.ipynb
-│   └── 04_parameter_adjustment.ipynb   (planned)
+│   └── 04_classical_benchmarks.ipynb   
 ├── src/                                 (planned)
 │   ├── __init__.py
 │   ├── rolling.py       ← rolling window TDA
@@ -64,8 +64,8 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/03_early_warning_s
 - [x] Notebook 02: Topological transitions — first view of topological transitions
 - [x] Notebook 03: Early warning signal — L¹/L² norms, spectral density, variance, ACF, and Kendall's τ trend testing
 - [x] Statistical trend testing (Kendall's τ over the 250-day pre-crash window, per Guttal et al.)
-- [ ] Statistical significance testing (surrogate-data null models, per Guttal et al.)
-- [ ] Notebook 04: Parameter Adjustment — persistence-based w vs w=50
+- [] Statistical significance testing (surrogate-data null models, per Guttal et al.)
+- [x] Notebook 04: Classical benchmarks — realized volatility and GARCH(1,1) vs. the topological indicators over the same pre-crash windows
 - [ ] src/ modules
 - [ ] tests/
 

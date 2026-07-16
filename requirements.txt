@@ -6,4 +6,5 @@ yfinance
 ripser
 persim
 scikit-learn
+arch
 jupyter
