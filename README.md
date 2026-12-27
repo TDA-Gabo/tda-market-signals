@@ -77,6 +77,7 @@ tda-market-signals/
 ├── README.md
 ├── requirements.txt
 ├── notebooks/
+│   ├── crash_calendar.py               ← shared event dates for notebooks 03–05
 │   ├── 01_market_data.ipynb             ← download and log-returns
 │   ├── 02_topological_transitions.ipynb ← sliding windows and persistence diagrams
 │   ├── 03_early_warning_signal.ipynb    ← landscape norms, indicators, Kendall's τ
